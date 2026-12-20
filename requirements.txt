@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+scikit-learn==YOUR_VERSION
+joblib
+requests

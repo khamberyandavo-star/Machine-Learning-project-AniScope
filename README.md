@@ -1,1 +1,1 @@
-# Machine-Learning-project-AniScope
+# Machine Learning UFAR Course project
